@@ -30,10 +30,10 @@ public class SetCollections {
 		System.out.println(n1);
 		
 		
-		Set<String> n2 = new TreeSet<String>();
-		//n1.add("cat");
-		n2.add("5");
-		n2.add("H");
+		Set<Object> n2 = new TreeSet<Object>();
+		n1.add("cat");
+		n2.add(5);
+		n2.add('H');
 		n2.add("Cat");
 		n2.add("rat");
 		n2.add("Apple");
@@ -44,7 +44,7 @@ public class SetCollections {
 		n.isEmpty();
 		n1.remove("cat");
 		System.out.println(n1);
-		n1.size();
+		System.out.println(n1.size());
 		n.retainAll(n2);
 		System.out.println(n);
 		n.removeAll(n1);
